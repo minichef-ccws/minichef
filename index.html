@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Chef | CCWS Ideathon</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #faf8ff;
+  color: #20243a;
+}
+
+header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 15px #00000010;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #8c6ce8;
+}
+
+nav a {
+  text-decoration: none;
+  color: #343449;
+  margin-left: 18px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 75px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  background: linear-gradient(135deg,#fff0f7,#edf2ff);
+}
+
+.hero h1 {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span { color: #a16de0; }
+
+.hero p {
+  color: #66677b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 470px;
+  object-fit: contain;
+  background: white;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  background: #8c6ce8;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section { padding: 75px 8%; }
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.heading p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.colors { background: white; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.product {
+  padding: 15px;
+  border: 2px solid #eee;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.product:hover,
+.product.active {
+  border-color: #a16de0;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px #a16de022;
+}
+
+.product img {
+  width: 100%;
+  height: 290px;
+  object-fit: contain;
+}
+
+.product h3 {
+  text-align: center;
+  padding: 15px;
+}
+
+.problem {
+  background: #151d31;
+  color: white;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #222e47;
+  padding: 28px;
+  border-radius: 18px;
+}
+
+.card h3 {
+  margin: 15px 0;
+}
+
+.card p {
+  color: #d1d6e2;
+  line-height: 1.7;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.step {
+  padding: 25px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.step h3 { margin: 15px 0; }
+
+.step p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.benefits {
+  background: #f0edff;
+}
+
+.benefit {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+footer {
+  background: #151d31;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+
+@media(max-width:750px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 45px; }
+  .products, .cards, .steps {
+    grid-template-columns: 1fr;
+  }
+  nav a { margin-left: 7px; font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🐾 MINI CHEF</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#colors">Colors</a>
+    <a href="#working">Working</a>
+    <a href="#benefits">Benefits</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero">
+  <div>
+    <h1>Meet <span>Mini Chef!</span></h1>
+    <p>
+      A creative food-machine concept designed
+      to encourage better food hygiene,
+      ingredient awareness and a more
+      transparent food experience.
+    </p>
+    <a href="#about" class="button">Explore Mini Chef →</a>
+  </div>
+
+  <img src="machine-blue.jpg"
+       alt="Original Mini Chef machine">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="heading">
+    <h2>About Mini Chef</h2>
+    <p>
+      A student innovation project for the
+      Cambridge Core World School Ideathon.
+    </p>
+  </div>
+
+  <p style="text-align:center;line-height:1.9;color:#666">
+    Mini Chef is designed to address concerns
+    about food hygiene and ingredient freshness
+    in cafeterias and other food-serving places.
+    It aims to make the food experience more
+    reliable and convenient.
+  </p>
+</section>
+
+<!-- COLORS -->
+<section class="colors" id="colors">
+  <div class="heading">
+    <h2>Choose Your Mini Chef</h2>
+    <p>Three beautiful color editions.</p>
+  </div>
+
+  <div class="products">
+
+    <div class="product active" onclick="chooseColor(this,'Pink')">
+      <img src="machine-pink.jpg" alt="Pink Mini Chef">
+      <h3>Pink Edition</h3>
+    </div>
+
+    <div class="product" onclick="chooseColor(this,'Sky Blue')">
+      <img src="machine-blue.jpg" alt="Blue Mini Chef">
+      <h3>Sky Blue Edition</h3>
+    </div>
+
+    <div class="product" onclick="chooseColor(this,'Lavender')">
+      <img src="machine-lavender.jpg" alt="Lavender Mini Chef">
+      <h3>Lavender Edition</h3>
+    </div>
+
+  </div>
+
+  <p id="selected" style="text-align:center;margin-top:25px">
+    Selected: Pink Edition
+  </p>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="heading">
+    <h2>Why Mini Chef?</h2>
+    <p style="color:#ccc">
+      Understanding everyday food concerns.
+    </p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🥗 Ingredient Freshness</h3>
+      <p>
+        Customers may not always know
+        whether ingredients are fresh
+        or past their expiry date.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🧼 Food Hygiene</h3>
+      <p>
+        Clean food handling and proper
+        preparation are important for
+        everyone's health.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🛡️ Food Safety</h3>
+      <p>
+        Better food-handling practices
+        can help reduce food-safety risks.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- WORKING -->
+<section id="working">
+  <div class="heading">
+    <h2>How Mini Chef Works</h2>
+    <p>Explore the intended concept workflow.</p>
+  </div>
+
+  <div class="steps">
+
+    <div class="step">
+      <h3>01. Select</h3>
+      <p>
+        The user selects the food they
+        want from the available options.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>02. Prepare</h3>
+      <p>
+        The machine is intended to
+        prepare or handle the selected
+        food through its planned process.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>03. Serve</h3>
+      <p>
+        The food is presented to the
+        user through the serving section.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits" id="benefits">
+  <div class="heading">
+    <h2>Our Innovation</h2>
+    <p>What makes Mini Chef special?</p>
+  </div>
+
+  <div class="benefit">
+    <h3>✨ Compact Design</h3>
+    <p>A small and creative machine concept.</p>
+  </div>
+
+  <div class="benefit">
+    <h3>🌱 Hygiene Awareness</h3>
+    <p>Promotes attention to clean food handling.</p>
+  </div>
+
+  <div class="benefit">
+    <h3>🔩 Material Consideration</h3>
+    <p>
+      The project aims to use a rust-resistant
+      material. Its exact specification should
+      be confirmed.
+    </p>
+  </div>
+
+  <div class="benefit">
+    <h3>💡 Future Innovation</h3>
+    <p>
+      The concept can be developed further
+      with improved food-safety features.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h2>MINI CHEF 🐾</h2>
+  <p>CCWS Ideathon · Second Level</p>
+  <p>Imagine. Innovate. Create.</p>
+</footer>
+
+<script>
+function chooseColor(element, colour) {
+  document.querySelectorAll('.product').forEach(
+    item => item.classList.remove('active')
+  );
+
+  element.classList.add('active');
+
+  document.getElementById('selected').innerText =
+    'Selected: ' + colour + ' Edition';
+}
+</script>
+
+</body>
+</html>
+
